@@ -14977,6 +14977,8 @@
         "name": "BitYuan Mainnet",
         "chain": "BTY",
         "rpc": [
+            "https://node2.bityuan.com/eth",
+            "https://node1.bityuan.com/eth",
             "https://mainnet.bityuan.com/eth"
         ],
         "faucets": [],
