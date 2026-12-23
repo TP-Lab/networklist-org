@@ -63534,7 +63534,32 @@
     "color_chain_text": "0xFFFFFF",
     "ic_home_logo": "https://www.aoulink.io/aou.png"
   }
+},
+{
+  "name": "RecehChain",
+  "chain": "RECEH",
+  "rpc": [
+    "https://rpc.receh.web.id"
+  ],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Receh",
+    "symbol": "RECEH",
+    "decimals": 18
+  },
+  "infoURL": "https://receh.web.id/",
+  "shortName": "receh",
+  "chainId": 88808,
+  "networkId": 88808,
+  "explorers": [
+    {
+      "name": "RecehChain Explorer",
+      "url": "https://scan.cryptoreceh.com",
+      "standard": "EIP3091"
+    }
+  ]
 }
+
 
 ]
 
