@@ -63534,7 +63534,30 @@
     "color_chain_text": "0xFFFFFF",
     "ic_home_logo": "https://www.aoulink.io/aou.png"
   }
-}
-
+},
+    {
+        "name": "KRON",
+        "chainId": 89600,
+        "shortName": "kron",
+        "chain": "KRON",
+        "network": "mainnet",
+        "networkId": 89600,
+        "nativeCurrency": {
+            "name": "KRON",
+            "symbol": "KRON",
+            "decimals": 18
+        },
+        "rpc": [
+            "https://rpc.kron.homes"
+        ],
+        "faucets": [],
+        "infoURL": "https://kron-quantum-shield.lovable.app",
+        "explorers": [
+            {
+                "name": "KRON Scan",
+                "url": "https://scan.kron.homes",
+                "standard": "EIP3091"
+            }
+        ]
+    }
 ]
-
